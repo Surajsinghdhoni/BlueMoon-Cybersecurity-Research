@@ -1,0 +1,6 @@
+{
+  "schema": "bluemoon-research-hunt-v1",
+  "events_analyzed": 1,
+  "alerts": [],
+  "interpretation": "Heuristic process correlation, not proof of CVE exploitation"
+}

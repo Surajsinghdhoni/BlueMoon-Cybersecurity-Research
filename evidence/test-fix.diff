@@ -1,0 +1,22 @@
+diff --git a/tests/test_hunt_chain.py b/tests/test_hunt_chain.py
+index b1d71d6..7c57bcb 100644
+--- a/tests/test_hunt_chain.py
++++ b/tests/test_hunt_chain.py
+@@ -2,7 +2,7 @@ import json
+ from pathlib import Path
+ from tempfile import TemporaryDirectory
+ import unittest
+-from tools.hunt_chain import basename, hunt, load_events, normalize, time_near
++from tools.hunt_chain import basename, hunt, load_events, normalize, near
+ 
+ 
+ class ChainHuntTests(unittest.TestCase):
+@@ -82,7 +82,7 @@ class ChainHuntTests(unittest.TestCase):
+     def test_time_must_move_forward(self):
+         first = self.event(time="2026-09-01T12:00:04Z")
+         earlier = self.event(time="2026-09-01T12:00:03Z")
+-        self.assertFalse(time_near(first, earlier))
++        self.assertFalse(near(first, earlier))
+ 
+ 
+ if __name__ == "__main__":

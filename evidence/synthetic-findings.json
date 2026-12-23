@@ -1,0 +1,22 @@
+{
+  "schema": "bluemoon-research-hunt-v1",
+  "events_analyzed": 2,
+  "alerts": [
+    {
+      "rule": "BLUEMOON-LIKE-BROWSER-EXECUTION",
+      "classification": "heuristic_requires_review",
+      "cve_exploitation_proven": false,
+      "timestamp_utc": "2026-09-01T12:00:00Z",
+      "parent_image": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "image": "C:\\Windows\\System32\\cmd.exe",
+      "command_line": "cmd.exe /c echo benign-test",
+      "reasons": [
+        "Browser image is the parent of a command or download utility"
+      ],
+      "evidence_ids": [
+        "{11111111-1111-1111-1111-111111111111}"
+      ]
+    }
+  ],
+  "interpretation": "Heuristic process correlation, not proof of CVE exploitation"
+}

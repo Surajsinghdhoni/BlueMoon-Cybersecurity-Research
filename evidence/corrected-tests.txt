@@ -1,0 +1,19 @@
+test_benign_process_does_not_alert (test_hunt_chain.ChainHuntTests.test_benign_process_does_not_alert) ... ok
+test_jsonl_and_array_loaders (test_hunt_chain.ChainHuntTests.test_jsonl_and_array_loaders) ... ok
+test_malformed_input (test_hunt_chain.ChainHuntTests.test_malformed_input) ... ok
+test_network_operation_in_command_line (test_hunt_chain.ChainHuntTests.test_network_operation_in_command_line) ... ok
+test_no_false_guid_join (test_hunt_chain.ChainHuntTests.test_no_false_guid_join) ... ok
+test_outside_window_not_joined (test_hunt_chain.ChainHuntTests.test_outside_window_not_joined) ... ok
+test_process_guid_correlation (test_hunt_chain.ChainHuntTests.test_process_guid_correlation) ... ok
+test_simple_browser_child (test_hunt_chain.ChainHuntTests.test_simple_browser_child) ... ok
+test_size_limit (test_hunt_chain.ChainHuntTests.test_size_limit) ... ok
+test_time_must_move_forward (test_hunt_chain.ChainHuntTests.test_time_must_move_forward) ... ok
+test_windows_basename_cross_platform (test_hunt_chain.ChainHuntTests.test_windows_basename_cross_platform) ... ok
+test_actual_patch_files_present (test_v8_patch.V8PatchTests.test_actual_patch_files_present) ... ok
+test_missing_regression_file_fails_provenance (test_v8_patch.V8PatchTests.test_missing_regression_file_fails_provenance) ... ok
+test_wrong_directory (test_v8_patch.V8PatchTests.test_wrong_directory) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.053s
+
+OK
